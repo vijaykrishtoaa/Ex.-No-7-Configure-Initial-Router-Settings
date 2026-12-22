@@ -79,11 +79,12 @@ ________________________________________
 •	To save configuration: copy running-config startup-config, wr, copy startup-config flash<br>
 ________________________________________
 # Output (Attach Screenshots)
-•	Console connection to router<br>
-•	Running configuration before and after<br>
-•	MOTD banner display<br>
-•	Password prompts<br>
-•	Saved configuration in NVRAM and flash<br>
+<img width="1917" height="1077" alt="Screenshot 2026-12-22 200704" src="https://github.com/user-attachments/assets/00db7fa2-e362-4f56-85fe-a1c78bdf5fa4" />
+<img width="1917" height="1076" alt="Screenshot 2026-12-22 200730" src="https://github.com/user-attachments/assets/1405a316-571e-47a3-b8a9-b40a8e4b77cc" />
+<img width="1915" height="1076" alt="Screenshot 2026-12-22 200917" src="https://github.com/user-attachments/assets/8bf6592c-7fae-41fd-b6ba-2331dc3d807f" />
+
+
+
 ________________________________________
 # Result
 The router was successfully configured with hostname, banner, encrypted passwords, and secure console access. The configuration was verified and saved to NVRAM and flash, ensuring persistence across reboots.
